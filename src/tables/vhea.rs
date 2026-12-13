@@ -21,8 +21,8 @@
 //!   than the older "centre-line to neighbour-line" reading.
 //!
 //! Both versions are 36 bytes and parse with the same offset table
-//! ([`Self::parse`] handles both transparently). The version field is
-//! preserved in [`Self::version_raw`] so callers can introspect which
+//! ([`VheaTable::parse`] handles both transparently). The version field is
+//! preserved in [`VheaTable::version_raw`] so callers can introspect which
 //! form they got.
 //!
 //! ## Field layout (§5.7.9, big-endian)

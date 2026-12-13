@@ -16,7 +16,7 @@
 //! * Records "must be sorted in order of increasing rangeMaxPPEM
 //!   value." §5.3.7 also calls out the `0xFFFF` sentinel "should" rule
 //!   for the final record; we enforce the sort invariant and surface
-//!   the sentinel via [`Self::covers_all_sizes`].
+//!   the sentinel via [`GaspTable::covers_all_sizes`].
 //! * `rangeGaspBehavior` reserved bits (`0xFFF0`) are documented "set
 //!   to 0" but we tolerate non-zero reserved bits so a typo from a font
 //!   tool does not lock the consumer out of a per-glyph rasterisation
@@ -24,7 +24,7 @@
 //!
 //! ## Lookup
 //!
-//! [`Self::behavior_for_ppem`] picks the first record whose
+//! [`GaspTable::behavior_for_ppem`] picks the first record whose
 //! `rangeMaxPPEM` is at least the requested ppem. This mirrors the
 //! §5.3.7 description "Upper limit of range, in PPEM" — a ppem of 12
 //! against records `[8, 16, 0xFFFF]` lands on the second record. A ppem

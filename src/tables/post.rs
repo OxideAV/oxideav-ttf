@@ -32,7 +32,7 @@
 //!
 //! ## Standard-Macintosh-glyph-name list
 //!
-//! ISO §5.2.10.1 defers to "Reference [2]" (Apple's TrueType
+//! ISO §5.2.10.1 defers to "Reference `[2]`" (Apple's TrueType
 //! Reference Manual, Chap 6 — the `RM06/Chap6post.html` page) for the
 //! list of the 258 standard Macintosh glyph names. The MS Learn
 //! `otspec-post` page does the same. That 258-name array is now staged

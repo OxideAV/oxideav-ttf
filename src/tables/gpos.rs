@@ -108,7 +108,7 @@ const VF_Y_ADV_DEVICE: u16 = 0x0080;
 
 /// A GPOS `ValueRecord` decoded into its four geometric fields.
 ///
-/// Returned by [`GposTable::lookup_single_pos`] and
+/// Returned by `GposTable::lookup_single_pos` and
 /// [`GposTable::apply_lookup_type_8`]. All four fields are in TT font
 /// units (Y-up); fields the on-disk record's `valueFormat` does NOT
 /// flag are returned as `0`. The four device-table offsets in the

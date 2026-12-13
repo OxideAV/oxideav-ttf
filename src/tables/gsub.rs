@@ -38,7 +38,7 @@
 //! In addition to the per-lookup walkers, this module decodes the
 //! **ScriptList** + **FeatureList** at parse time so callers can ask
 //! "which lookup indices implement feature `init` for script `arab`?"
-//! via [`Font::gsub_features_for_script`]. The lookup-index list is
+//! via [`Font::gsub_features_for_script`](crate::Font::gsub_features_for_script). The lookup-index list is
 //! the bridge between feature tags (what a shaper asks for) and the
 //! per-lookup substitution machinery (what changes the glyph stream).
 //!

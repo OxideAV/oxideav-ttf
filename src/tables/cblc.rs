@@ -51,7 +51,7 @@
 //!           pairs (numGlyphs + 1 entries; final pair holds the trailing
 //!           offset for length).
 //! Format 5: sparse + constant-metrics. u32 imageSize + BigGlyphMetrics
-//!           + u32 numGlyphs + u16 glyphIdArray[numGlyphs].
+//!           + u32 numGlyphs + u16 `glyphIdArray[numGlyphs]`.
 //!
 //! We resolve glyph → `(image_format, image_data_offset, image_data_len,
 //! ppem_x, ppem_y, metrics_kind)` and let the consumer crate pull the
